@@ -1,0 +1,1 @@
+Place your certificate PDF files in this folder, then update their links in index.html.
